@@ -1,0 +1,7 @@
+name: Reasoning
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - ipykernel
+prefix: /home/ardo0115/.conda/envs/Reasoning
