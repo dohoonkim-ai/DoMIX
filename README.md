@@ -52,7 +52,7 @@ Each subproject has a separate environment.
 
 ```bash
 cd ContinualDAP
-conda env create -f environment.yml         
+conda env create -f environment.yml        # or environment_full.yml 
 conda activate domix_dap
 ```
 
